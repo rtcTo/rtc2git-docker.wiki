@@ -1,4 +1,3 @@
-= Using the docker image to migrate from RTC to Git
 This Wiki should give you the basic hints how to proceed, when trying to migrate an existing RTC repositor to Git. The following preconditions are required:
 
 1. A running docker environment
