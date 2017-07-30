@@ -1,0 +1,27 @@
+= Using the docker image to migrate from RTC to Git
+This Wiki should give you the basic hints how to proceed, when trying to migrate an existing RTC repositor to Git. The following preconditions are required:
+
+1. A running docker environment
+2. The version of your RTC Server in order to pick the correct docker image
+
+== Installing Docker environment
+If you don't have a docker environment already, you have to install that first. Please consider the https://www.docker.com/[Docker website] for more informations about installing it on your environment.
+
+== Getting and starting the RTC2GIT docker image
+When you got a running docker environment and your current RTC version you can start the image the first time using the
+following command replacing <version>:
+
+----
+docker run -it --name rtc2git rtcto/rtc2git:<version>
+----
+
+When you exit the migration image, you can restart it using the following command:
+
+----
+docker start -i rtc2git
+----
+
+For more extended usage of the docker image please consult the https://github.com/rtcTo/rtc2git-docker[rtc2git-docker README]
+
+== The actual migration
+The actual migration steps are described in the https://github.com/rtcTo/rtc2gitcli#usage[rtc2gitcli README].
